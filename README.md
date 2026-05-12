@@ -29,14 +29,12 @@ A C++ console application simulating a food ordering platform similar to Foodpan
 
 **Example:**
 
-How many orders do you want to enter? 1
-Creating order
-Input restaurant name: PizzaHouse
-Enter the number of products in the order: 2
-Input the names of 2 products:
-Margherita
-Pepperoni
-Successful order (ID: 1)! Delivery time: X min.
+> How many orders do you want to enter? 1
+> Creating order
+> Input restaurant name: PizzaHouse
+> Enter the number of products in the order: 2
+> Input the names of 2 products: Margherita Pepperoni
+> Successful order (ID: 1)! Delivery time: X min.
 
 ## Project Structure
 
